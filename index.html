@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#071b17">
+  <meta name="description" content="Uma mensagem especial de Natal para a família.">
+  <title>Feliz Natal, Família!</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+
+<body>
+  <canvas id="snow" aria-hidden="true"></canvas>
+  <div class="ambient-glow" aria-hidden="true"></div>
+
+  <main>
+    <section class="intro scene active" id="intro" aria-labelledby="intro-title">
+      <div class="eyebrow"><span class="sparkle">✦</span> UMA NOITE ESPECIAL <span class="sparkle">✦</span></div>
+      <h1 id="intro-title">Há momentos que<br><em>merecem ser celebrados.</em></h1>
+      <p>Preparei uma pequena surpresa para pessoas muito especiais.</p>
+      <button class="primary-button" id="start-button">Começar a surpresa <span>✧</span></button>
+      <div class="hint">Ative o som para acompanhar a experiência</div>
+    </section>
+
+    <section class="christmas scene" id="christmas" aria-label="Árvore de Natal iluminada">
+      <div class="moon"></div>
+      <div class="scene-heading">
+        <span class="eyebrow">QUE A MAGIA DO NATAL NOS ENCONTRE</span>
+        <h2>O melhor presente<br>é estarmos <em>juntos.</em></h2>
+      </div>
+      <div class="tree-wrap" aria-hidden="true">
+        <div class="tree-star">✦</div>
+        <div class="tree">
+          <div class="tree-layer layer-one"></div>
+          <div class="tree-layer layer-two"></div>
+          <div class="tree-layer layer-three"></div>
+          <div class="garland garland-one"></div>
+          <div class="garland garland-two"></div>
+          <div class="ornaments">
+            <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+          </div>
+        </div>
+        <div class="tree-trunk"></div>
+        <div class="gifts"><span class="gift gift-one"></span><span class="gift gift-two"></span><span
+            class="gift gift-three"></span></div>
+      </div>
+      <button class="continue-button" id="message-button">Uma mensagem para vocês <span>→</span></button>
+    </section>
+
+    <section class="message scene" id="message" aria-labelledby="message-title">
+      <div class="message-card">
+        <div class="ornament-top">✧　❄　✧</div>
+        <p class="eyebrow">COM TODO O MEU CARINHO</p>
+        <h2 id="message-title">Feliz Natal,<br><em>Família!</em></h2>
+        <div class="divider"><span>✦</span></div>
+        <p class="message-copy">
+          Que neste Natal não faltem motivos para sorrir, amor para compartilhar
+          e pessoas especiais para abraçar.
+        </p>
+        <p class="message-copy">
+          Que a nossa família continue sendo nosso maior presente, e que cada
+          momento juntos seja motivo de gratidão.
+        </p>
+        <p class="message-copy">
+          Que Deus abençoe nosso lar, ilumine nossos caminhos e nos permita
+          viver muitos outros Natais juntos.
+        </p>
+        <div class="signature">Com amor, para sempre. <span>♥</span></div>
+        <button class="continue-button message-next" id="dev-tree-button">Uma última surpresa <span>→</span></button>
+        <button class="replay-button" id="replay-button">Voltar ao início ↻</button>
+      </div>
+    </section>
+
+    <section class="dev-tree scene" id="dev-tree" aria-labelledby="dev-tree-title">
+      <div class="dev-heading">
+        <p class="eyebrow">UM NATAL COM UM TOQUE DE CÓDIGO</p>
+        <h2 id="dev-tree-title">Construído com <em>carinho</em> e um pouco de código.</h2>
+        <p class="dev-subtitle">Até no mundo da tecnologia, as melhores conexões são as que fazemos em família.</p>
+      </div>
+      <div class="terminal-frame">
+        <div class="terminal-bar"><span class="terminal-dots"><i></i><i></i><i></i></span><span>natal.js — festive
+            mode</span><span class="terminal-status">● RUNNING</span></div>
+        <canvas id="dev-tree-canvas" aria-label="Árvore de Natal formada por símbolos de programação"></canvas>
+        <div class="terminal-footer"><span>const christmas = "family";</span><span>100% love <b>♥</b></span></div>
+      </div>
+      <p class="dev-closing">Que nunca faltem <span>boas conexões</span>, histórias para compartilhar<br>e motivos para
+        celebrar. <strong>Feliz Natal! ✨</strong></p>
+      <button class="replay-button dev-replay" id="dev-replay-button">Recomeçar experiência ↻</button>
+    </section>
+  </main>
+
+  <button class="sound-button" id="sound-button" aria-label="Ativar ou desativar música"
+    title="Ativar ou desativar música">
+    <span class="sound-icon">♫</span><span id="sound-label">Som ligado</span>
+  </button>
+  <div class="bottom-note">FEITO COM CARINHO • NATAL 2026</div>
+</body>
+
+</html>
